@@ -1,0 +1,37 @@
+----Creating Vertual ENV-----
+
+python -m venv myenv
+myenv\Scripts\activate
+
+conda create venv -p myenv python==3.12
+conda activate venv
+
+pip install vertualenv
+virtualenv -p python3 myenv
+myenv\Scripts\activate
+
+
+---Comments
+## this is single line Comments
+'''
+multi line Comments
+python comments
+
+'''
+
+--Variable
+Python is case sensetive
+
+---indentation
+python uses indentation to define block of code
+
+age = 9
+if age > 18:
+     print("You are an adult")
+
+     
+---line continuation
+
+
+
+
